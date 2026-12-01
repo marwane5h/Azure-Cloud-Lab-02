@@ -1,0 +1,9 @@
+# Copy this to ~/.ssh/config and replace the placeholders.
+Host bastion
+    HostName <BASTION_PUBLIC_IP>
+    User azureuser
+
+Host backend
+    HostName 10.0.2.4
+    User azureuser
+    ProxyJump bastion
